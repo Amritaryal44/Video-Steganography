@@ -1,0 +1,2 @@
+numpy==2.6.0
+pycryptodome==4.8.1
