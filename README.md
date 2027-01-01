@@ -69,6 +69,19 @@ enc_path = "out/covered.mkv"
 
 Decrypted video is saved in ```out/secret_revealed.mkv```
 
+### Simple GUI (Windows)
+
+Install Python 3 and FFmpeg, then double-click `run.bat`. The first run creates a private `.venv` and installs `requirements-gui.txt` into it.
+
+- **Hide** tab: choose a cover video, a secret video and an optional password.
+- **Reveal** tab: save the secret video as an MP4.
+
+The GUI uses its own engine, `video_core.py`, with the same picture method as `encrypt.py`. It can also reveal videos made by `encrypt.py`, but `decrypt.py` cannot fully reveal videos made by the GUI, because the sound is stored differently and may be encrypted.
+
+Output files are very large. Converting or uploading them to a site that re-encodes destroys the hidden video.
+
+Tests: `.venv\Scripts\python -m unittest discover tests`
+
 **Video Reference**
 - cover video : [Link][cover]
 - secret video : [Link][secret]
